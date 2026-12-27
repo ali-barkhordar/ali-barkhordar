@@ -1,6 +1,6 @@
 # Ali Barkhordar
 
-Ali Barkhordar is the Founder and Chief Executive Officer of Ultimate Business Capital LLC (UBC), a Wyoming specialty finance firm that buys performing commercial receivables after independently underwriting each position. He has twelve years of experience in specialty finance and commercial underwriting.
+Ali Barkhordar is the Founder and Chief Executive Officer of Ultimate Business Capital LLC (UBC), a Sheridan, Wyoming specialty finance firm that independently underwrites and acquires participations in performing commercial receivables. He has twelve years of experience in specialty finance and commercial underwriting.
 
 ## Focus
 - Underwriting performing commercial receivables
