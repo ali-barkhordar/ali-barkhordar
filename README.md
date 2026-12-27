@@ -9,7 +9,7 @@ Ali Barkhordar is the Founder and Chief Executive Officer of Ultimate Business C
 
 ## Selected Writing
 - [Why a Sale of Future Receivables Is Not a Loan](https://ultimatebusinesscapital.com/post/why-a-sale-of-future-receivables-is-not-a-loan)
-- [AI Funding Agents: Why the Advantage Belongs to Whoever Holds the Better Data](https://ultimatebusinesscapital.com/post/ai-funding-agents-why-the-advantage-belongs-to-whoever-holds-the-better-data)
+- [Operating Lessons From 350 Commercial Receivable Participations](https://www.ultimatebusinesscapital.com/post/operating-lessons-from-350-commercial-receivable-participations)
 
 ## Education
 Associate in Arts, Cañada College
