@@ -15,4 +15,4 @@ Ali Barkhordar is the Founder and Chief Executive Officer of Ultimate Business C
 Associate in Arts, Cañada College
 
 ## Elsewhere
-[alibarkhordar.com](https://alibarkhordar.com) · [Ultimate Business Capital](https://ultimatebusinesscapital.com) · [LinkedIn](https://linkedin.com/in/alibarkhordar) · [X](https://x.com/AliBarkhordar_) · [Medium](https://medium.com/@ali-barkhordar) · [Substack](https://substack.com/@alibarkhordar)
+[alibarkhordar.com](https://alibarkhordar.com) · [Ultimate Business Capital](https://ultimatebusinesscapital.com) · [LinkedIn](https://linkedin.com/in/alibarkhordar) · [X](https://x.com/AliBarkhordar_) · [Medium](https://medium.com/@ali-barkhordar) · [Substack](https://substack.com/@alibarkhordar) · [Google Developer](https://me.developers.google.com/u/alibarkhordar) · [Wikidata](https://www.wikidata.org/wiki/Q141923893)
