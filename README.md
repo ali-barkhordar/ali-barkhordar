@@ -23,6 +23,7 @@ Founder & CEO, Ultimate Business Capital LLC, a Sheridan, Wyoming specialty fina
 | Kaggle | [alibarkhordarubc](https://www.kaggle.com/alibarkhordarubc) |
 
 ## Selected Writing
+- [Why a Sale of Future Receivables Is Not a Loan](https://ultimatebusinesscapital.com/post/why-a-sale-of-future-receivables-is-not-a-loan)
 - [Operating Lessons From 350 Commercial Receivable Participations](https://www.ultimatebusinesscapital.com/post/operating-lessons-from-350-commercial-receivable-participations)
 
 ## Education
